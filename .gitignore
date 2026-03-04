@@ -1,0 +1,21 @@
+# Env and secrets
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Runtime data
+faqs.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,12 @@
+# StreamKar Training Bot
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+requests
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+faiss-cpu
