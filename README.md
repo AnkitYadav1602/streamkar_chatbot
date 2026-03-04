@@ -125,13 +125,4 @@ You can add FAQs that describe the app, safety, downloads (App Store, Play Store
 
 ---
 
-## Video
 
-Record a short video that shows:
-
-1. Starting the API and Streamlit app.  
-2. Adding 1–2 FAQs (Postman or UI).  
-3. Asking 2–3 questions and showing the answers.  
-4. A quick walkthrough of the code: `api.py` (add_faq, ask, RAG) and `bot_ui.py` (calling the API).
-
-This README and the code together give you everything needed to run and explain the StreamKar training bot.
